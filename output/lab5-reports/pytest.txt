@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\Bugae\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe
+rootdir: C:\Proects\CarSpot
+collecting ... collected 13 items
+
+tests/lab5/test_analytics.py::test_empty_period[7] PASSED                [  7%]
+tests/lab5/test_analytics.py::test_empty_period[30] PASSED               [ 15%]
+tests/lab5/test_analytics.py::test_empty_period[90] PASSED               [ 23%]
+tests/lab5/test_analytics.py::test_payment_boundaries[before-start] PASSED [ 30%]
+tests/lab5/test_analytics.py::test_payment_boundaries[at-start] PASSED   [ 38%]
+tests/lab5/test_analytics.py::test_payment_boundaries[at-now] PASSED     [ 46%]
+tests/lab5/test_analytics.py::test_payment_boundaries[after-now] PASSED  [ 53%]
+tests/lab5/test_analytics.py::test_occupancy[available-0] PASSED         [ 61%]
+tests/lab5/test_analytics.py::test_occupancy[occupied-100] PASSED        [ 69%]
+tests/lab5/test_analytics.py::test_occupancy[maintenance-0] PASSED       [ 76%]
+tests/lab5/test_analytics.py::test_archive_precedence PASSED             [ 84%]
+tests/lab5/test_analytics.py::test_average_and_daily_sum PASSED          [ 92%]
+tests/lab5/test_analytics.py::test_mixed_payment_counted_once PASSED     [100%]
+
+---- generated xml file: C:\Proects\CarSpot\output\lab5-reports\pytest.xml ----
+============================= 13 passed in 2.72s ==============================

@@ -1,0 +1,54 @@
+TAP version 13
+# (node:3004) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: empty database has no fabricated metrics
+ok 1 - empty database has no fabricated metrics
+  ---
+  duration_ms: 2.7794
+  type: 'test'
+  ...
+# Subtest: history survives missing spots and respects payment date boundaries
+ok 2 - history survives missing spots and respects payment date boundaries
+  ---
+  duration_ms: 0.4807
+  type: 'test'
+  ...
+# Subtest: all successive visits of one spot remain counted
+ok 3 - all successive visits of one spot remain counted
+  ---
+  duration_ms: 0.4287
+  type: 'test'
+  ...
+# Subtest: archived snapshot wins over active snapshot in checkout overlap
+ok 4 - archived snapshot wins over active snapshot in checkout overlap
+  ---
+  duration_ms: 0.3211
+  type: 'test'
+  ...
+# Subtest: mixed payment counts once with arbitrary cash/card split
+ok 5 - mixed payment counts once with arbitrary cash/card split
+  ---
+  duration_ms: 2.9884
+  type: 'test'
+  ...
+# Subtest: payment dates and completion dates are independent
+ok 6 - payment dates and completion dates are independent
+  ---
+  duration_ms: 0.873
+  type: 'test'
+  ...
+# Subtest: period changes historical totals but not occupancy
+ok 7 - period changes historical totals but not occupancy
+  ---
+  duration_ms: 0.6241
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 328.5791

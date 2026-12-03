@@ -1,0 +1,38 @@
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Proects\CarSpot\src-tauri\target\debug\incremental\carspot_lib-3qe50e67dojzb\s-hn35btydon-00hyuzg-working`
+
+warning: `carspot` (lib test) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.92s
+     Running unittests src\lib.rs (src-tauri\target\debug\deps\carspot_lib-6d091f7a280c148a.exe)
+
+running 3 tests
+test history::tests::migration_recovery_and_retention ... FAILED
+test visits::tests::visit_lifecycle ... FAILED
+test parking::tests::mongo_crud ... FAILED
+
+failures:
+
+---- history::tests::migration_recovery_and_retention stdout ----
+
+thread 'history::tests::migration_recovery_and_retention' (24920) panicked at src\history.rs:40:56:
+called `Result::unwrap()` on an `Err` value: ApiError { code: "database", message: "Ошибка MongoDB. Проверьте доступность сервера и настройки подключения" }
+
+---- visits::tests::visit_lifecycle stdout ----
+
+thread 'visits::tests::visit_lifecycle' (22060) panicked at src\visits.rs:322:56:
+called `Result::unwrap()` on an `Err` value: ApiError { code: "database", message: "Ошибка MongoDB. Проверьте доступность сервера и настройки подключения" }
+
+---- parking::tests::mongo_crud stdout ----
+
+thread 'parking::tests::mongo_crud' (20248) panicked at src\parking.rs:350:56:
+called `Result::unwrap()` on an `Err` value: ApiError { code: "database", message: "Ошибка MongoDB. Проверьте доступность сервера и настройки подключения" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    history::tests::migration_recovery_and_retention
+    parking::tests::mongo_crud
+    visits::tests::visit_lifecycle
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 3 filtered out; finished in 5.07s
+
+error: test failed, to rerun pass `--lib`

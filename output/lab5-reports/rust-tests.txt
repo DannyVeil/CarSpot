@@ -1,0 +1,16 @@
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Proects\CarSpot\src-tauri\target\debug\incremental\carspot_lib-3qe50e67dojzb\s-hn35btydon-00hyuzg-working`
+
+warning: `carspot` (lib test) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 32.73s
+     Running unittests src\lib.rs (src-tauri\target\debug\deps\carspot_lib-6d091f7a280c148a.exe)
+
+running 6 tests
+test history::tests::migration_recovery_and_retention ... ignored, Requires local MongoDB; isolated temporary database
+test parking::tests::mongo_crud ... ignored, Requires local MongoDB; creates and drops a uniquely named test database
+test visits::tests::visit_lifecycle ... ignored, Requires local MongoDB; isolated temporary database
+test visits::tests::hourly_rounding ... ok
+test visits::tests::mixed_payment_requires_exact_positive_split ... ok
+test parking::tests::validation ... ok
+
+test result: ok. 3 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
